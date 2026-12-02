@@ -2,3 +2,4 @@ http=06h2golfg35cbnsfk5725s76nsc1t86vsk4iflj1tf0gjd1mmukbk5pafs.crisp.bringyour.
 http=06h3bjs8a795l15bjl0hv14ioc2pomftlua68ckfit42m4epl4fujh7g10.by-us-fmt-5-edge-7.bringyour.com:7143, over-tls=true, tag=日本-札幌
 http=06h3d65nmg9se0d7kl3kfhnvu8dc77uc5obpgoh3ga85dpsknj8hg6g2n4.by-us-fmt-5-edge-1.bringyour.com:7161, over-tls=true, tag=英国-伦敦
 http=06h3d8sno4dpe7j5v8isee4cq83j55b3de89hj8b6dmtra6o3lomf11jb8.by-us-fmt-5-edge-0.bringyour.com:7137, over-tls=true, tag=英国-达德利
+http=06h3dpjc825199c2aj81kk533us21l1alq2pi5kd7ilhvblf3spvt4bjr0.by-us-fmt-5-edge-7.bringyour.com:7131, over-tls=true, tag=英国-伦敦2
