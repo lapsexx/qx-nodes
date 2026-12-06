@@ -1,4 +1,4 @@
-http=06h4j8a36fb8v1ktf8j6dr8sk6m716jdohpf1ntlr9i0ran8a43paqrsqc.by-us-fmt-5-edge-3.bringyour.com:7143, over-tls=true, tls-verification=false, fast-open=false, udp-relay=false, tag=美国
+http=06h4jcm8m863dd37i2kh4ml76b12gud1fj707hb8l5p8t6h2ks4dn6ghpc.by-us-fmt-5-edge-4.bringyour.com:7161, over-tls=true, tls-verification=false, fast-open=false, udp-relay=false, tag=新加坡
 http=06h2golfg35cbnsfk5725s76nsc1t86vsk4iflj1tf0gjd1mmukbk5pafs.crisp.bringyour.com:7167, over-tls=true, tag=美国
 http=06h4iken4lfjdmbo9mmhtof2cce635dhemeuiko1cv8d22kbpl74tbnals.by-us-fmt-5-edge-0.bringyour.com:7161, over-tls=true, tls-verification=false, fast-open=false, udp-relay=false, tag=加拿大
 http=06h3j5fb5bcp6dadb1l77le76vi9b4854ptrt9uqmrgur2dapatum2tk98.by-us-fmt-5-edge-4.bringyour.com:7125, over-tls=true, tag=日本
