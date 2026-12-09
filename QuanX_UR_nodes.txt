@@ -1,4 +1,4 @@
 http=06h5lc3a7afkeq66595gma7dul6occtfavaakk14j7lufdrcdk0dncgi50.by-us-fmt-5-edge-1.bringyour.com:7167, over-tls=true, tls-verification=false, fast-open=false, udp-relay=false, tag=美国
 http=06h5i5jgea8qud4l7pngmbip878m0ul7keuv230qj14m5q68mac6gn9uos.by-us-fmt-5-edge-0.bringyour.com:7161, over-tls=true, tls-verification=false, fast-open=false, udp-relay=false, tag=澳大利亚
-http=06h5jf4ah6pme0ngc9f1tp9n7cj9659qhupa7ihj2kfe2uereqsh1ci5ko.by-us-fmt-5-edge-7.bringyour.com:7155, over-tls=true, tls-verification=false, fast-open=false, udp-relay=false, tag=美国
+http=06h5mda30aiuqrmhptnjk50hfo7sa0k8h4vumj1f76a8n07hchf264qrjk.by-us-fmt-5-edge-7.bringyour.com:7161, over-tls=true, tls-verification=false, fast-open=false, udp-relay=false, tag=澳大利亚
 http=06h5maju28mqkcqauo53q86h5a05fgm7cl4tmja8s2t263na6q58um52ls.by-us-fmt-5-edge-1.bringyour.com:7119, over-tls=true, tls-verification=false, fast-open=false, udp-relay=false, tag=澳大利亚
