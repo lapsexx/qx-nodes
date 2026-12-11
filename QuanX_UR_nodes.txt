@@ -1,4 +1,4 @@
-http=06h60rl3sv9g90jgd9g4d1ru7jml7dlrtoet67da19ri4ecsg9g51egcms.by-us-fmt-5-edge-1.bringyour.com:7155, over-tls=true, tls-verification=false, fast-open=false, udp-relay=false, tag=美国
+http=06h65cq3sgh5o0lvai7f6ju36k835o13cvg38dtedb1e9r57i40h1pa9to.by-us-fmt-5-edge-1.bringyour.com:7125, over-tls=true, tls-verification=false, fast-open=false, udp-relay=false, tag=美国
 http=06h6111tti5co2c5b6ps9jvbbp1pkbigpop0oklredvd1pden9mssf5blg.by-us-fmt-5-edge-0.bringyour.com:7137, over-tls=true, tls-verification=false, fast-open=false, udp-relay=false, tag=美国
 http=06h5vv3hh1mkgp86ojrmc8h2jjas4j1c9as1h46r48arsr0ljjeo4v342g.by-us-fmt-5-edge-3.bringyour.com:7143, over-tls=true, tls-verification=false, fast-open=false, udp-relay=false, tag=美国
 http=06h603fv0d7ufou12qjtvl4c3cdt6ntkfsc5po922ishc04u01721pev8k.by-us-fmt-5-edge-1.bringyour.com:7161, over-tls=true, tls-verification=false, fast-open=false, udp-relay=false, tag=美国
